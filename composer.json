@@ -1,0 +1,22 @@
+{
+    "name": "profilestudio/debugbar-insights",
+    "description": "Artisan commands for inspecting Laravel Debugbar storage data",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "barryvdh/laravel-debugbar": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ProfileStudio\\DebugbarInsights\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ProfileStudio\\DebugbarInsights\\DebugbarInsightsServiceProvider"
+            ]
+        }
+    }
+}
